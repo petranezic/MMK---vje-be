@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>Kućne životinje</title>
+    <link rel="stylesheet" type="text/css" href="stil.css">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">      
+</head>
+<body>
+    <audio controls autoplay loop>
+      <source src="pjesma.mp3">
+    </audio>
+    <h1>Svijet kućnih ljubimaca</h1>
+      <p>- Kućni ljubimci donose <span>radost i sreću</span> u naše živote. Bilo da je riječ o psima, mačkama, 
+      ribicama ili pticama, svaki ljubimac ima svoj jedinstveni šarm</p>
+      <iframe name="f1"></iframe>
+      <a href="https://www.youtube.com/embed/cqHuWtKJfsc" target="f1">Pogledajte video o kućnim ljubimcima</a><br>
+      <video controls muted poster="poster.jpg" width="320" height="240">
+        <source src="video.mp4" type="video/mp4">
+      </video>
+    <h2>Uobičajeni kućni ljubimci:</h2>
+    <ul>
+      <li><b>pas</b></li>
+      <li><b>mačka</b></li>
+      <li><b>ribica</b></li>
+      <li><b>ptica</b></li>
+      <li><b>gmaz</b></li>
+      <li><b>glodavac</b></li>
+    </ul>
+    <ul>
+      <li><strong>Psi</strong> — <em>vjerni</em> i <em>razigrani</em> životinjski prijatelji koji ljudima pružaju ljubav, druženje i osjećaj sigurnosti</li>
+      <img src="pas.jpg">
+      <li><strong>Mačke</strong> — <em>neovisne</em> i <em>znatiželjne</em> životinje koje vole udobnost, igru ali i odmor</li>
+      <img src="mačka.jpg">
+      <li><strong>Ribice</strong> - <em>šarene</em> vodene životinje koje svojim kretanjem i bojama unose smirenost i ljepotu u svaki akvarij</li>
+      <img src="riba.jpg">
+      <li><strong>Ptice</strong> - <em>veseli</em> i <em>pjevajući</em> ljubimci koji svojim glasom i bojama unose radost u dom</li>
+      <img src="ptica.jpg">
+      <li><strong>Gmazovi</strong> - <em>egzotične</em> životinje koje zahtijevaju posebnu njegu i uvjete, ali su fascinantni ljubimci za promatranje</li>
+      <img src="gmaz.jpg">
+      <li><strong>Glodavci</strong> - <em>mali</em> i <em>razigrani</em> ljubimci poput hrčaka, zamoraca i kunića koji su idealni za manje prostore i pružaju mnogo zabave</li>
+      <img src="glodavac.jpg">
+    </ul>
+    <h2>Briga o kućnim ljubimcima:</h2>
+    <ol>
+      <li>Priprema hrane</li>
+      <li>Redovite posjete veterinaru</li>
+      <li>Redovita njega dlake, krzna...</li>
+      <li>Ovisno o vrsti životinje, svaka životinja mora imati dovoljno m<sup>2</sup> prostora za igru i kretanje </li>
+      <li>Životnje kao i ljudi svakodnevno trebaju svježu H<sub>2</sub>O kako bi ostale zdrave i aktivne</li>
+    </ol>
+    <form action="">
+      <div class="form-row">
+      <legend><b>Pozivamo vas da potpišete peticiju za zabranu testiranja šminke na životinjama.</b></legend><br>
+      <label for="ime">Ime:</label>
+      <input type="text" name="ime" size="30"><br>
+      <label for="prezime">Prezime:</label>
+      <input type="text" name="prezime" size="30">
+      </div>
+      <br>
+      <br>
+      <button type="submit">Pošalji</button>
+      <br><br>
+    </form>
+    <form action="">
+      <fieldset>
+        <div class="form-row">
+        <legend><b>Obavezni podatci:</b></legend><br>
+        <label for="mail">Email:</label>
+        <input type="email" name="mail" size="30" placeholder="ime.prezime@example.com"><br>
+        <label for="bday">Datum rođenja:</label>
+        <input type="date" name="rođendan">
+        </div>
+      </fieldset>
+      <br>
+      <fieldset>
+        <div class ="form-row">
+        <legend><b>Koji ti je najdraži kućni ljubimac:</b></legend><br>
+        <input type="checkbox" name="zivotinja" value="pas">Pas<br>
+        <input type="checkbox" name="zivotinja" value="macka">Mačka<br>
+        <input type="checkbox" name="zivotinja" value="riba">Riba<br>
+        <input type="checkbox" name="zivotinja" value="ptica">Ptica<br>
+        <input type="checkbox" name="zivotinja" value="gmaz">Gmaz<br>
+        <input type="checkbox" name="zivotinja" value="glodavac">Glodavac
+        </div>
+      </fieldset>
+      <br>
+      <button type="reset">Poništi</button>
+      <button type="submit">Pošalji</button><br><br>
+    </form>
+    <form>
+      <div class="form-row">
+      <legend><b>Koliko kućnih ljubimaca ti imaš?</b></legend><br>
+      <select name="BROJ ŽIVOTINJA" id="BrojŽivotinja">
+        <option value="0">0</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5 ili više">5 ili više</option><br>
+      </select>   
+      </div>
+    </form>
+    <form action="">
+      <div class="form-row">
+      <input list="Životinje" name="Životinje">
+      <datalist id="Životinje">
+        <option value="Pas" name="Životinje">
+        <option value="Mačka" name="Životinje">
+        <option value="Riba" name="Životinje">
+        <option value="Ptica" name="Životinje">
+        <option value="Gmaz" name="Životinje">
+        <option value="Glodavac" name="Životinje"><br>
+      </datalist>
+      </div>
+      <button type="submit">Pošalji</button><br><br>
+    </form>
+    <table>
+      <caption><b>Tablica popularnosti kućnih ljubimaca</b></caption>
+      <thead>
+        <tr>
+          <th colspan="2">Popularnost u postotcima</th>
+        </tr>
+      </thead>
+      <tbody>
+      <tr id="r1">
+        <td rowspan="7">ŽIVOTINJE</td>
+      </tr>
+      <tr>
+        <td>Pas</td>
+        <td>60%</td>
+      </tr>
+      <tr>
+        <td>Mačka</td>
+        <td>50%</td>
+      </tr>
+      <tr>
+        <td>Ribica</td>
+        <td>30%</td>
+      </tr>
+      <tr>
+        <td>Ptica</td>
+        <td>20%</td>
+      </tr>
+      <tr>
+        <td>Gmaz</td>
+        <td>10%</td>
+      </tr>
+      <tr>
+        <td>Glodavac</td>
+        <td>15%</td>
+      </tr>
+      </tbody>
+    </table>
+    <table>
+      <caption><b>Tablica životnog vijeka kućnih ljubimaca</b></caption>
+      <thead>
+        <tr>
+          <th colspan="3">Uobičajeni životni vijek u godinama</th>
+        </tr>
+      </thead>
+      <tbody>
+      <tr id="r1">
+        <td rowspan="7">ŽIVOTINJE</td>
+      </tr>
+      <tr>
+        <td>Pas</td>
+        <td>10-13 godina</td>
+      </tr>
+      <tr>
+        <td>Mačka</td>
+        <td>12-16 godina</td>
+      </tr>
+      <tr>
+        <td>Ribica</td>
+        <td>1-3 godine</td>
+      </tr>
+      <tr>
+        <td>Ptica</td>
+        <td>5-15 godina</td>
+      </tr>
+      <tr>
+        <td>Gmaz</td>
+        <td>10-20 godina</td>
+      </tr>
+      <tr>
+        <td>Glodavac</td>
+        <td>2-5 godina</td>
+      </tr>
+      </tbody>
+    </table>
+    <div id="d1">
+    <a href="https://www.zoocity.hr"
+    target="_blank">Posjetite naš omiljeni dućan za kućne ljubimce!</a>
+    </div>
+    <map name="životinje">
+      <area shape="circle" coords="100,170,40" href="1pas.jpg" target="s1">
+      <area shape="circle" coords="240,275,40" href="1mačka.jpg" target="s2">
+      <area shape="circle" coords="360,186,40" href="1pas.jpg" target="s3">
+      <area shape="circle" coords="495,230,40" href="1pas.jpg" target="s4">
+      <area shape="circle" coords="640,235,40" href="1mačka.jpg" target="s5">
+    </map>
+    <img src="životinje.jpg" usemap="#životinje">
+    <iframe name="s1"></iframe>
+    <iframe name="s2"></iframe>
+    <iframe name="s3"></iframe>
+    <iframe name="s4"></iframe>
+    <iframe name="s5"></iframe>
+</body>
+</html>
